@@ -1,0 +1,15 @@
+{
+  "name": "my-node-express-project",
+  "version": "1.0.0",
+  "description": "A simple Node.js project using Express framework",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "author": "",
+  "license": "ISC"
+}
